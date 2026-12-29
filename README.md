@@ -32,3 +32,8 @@ The names "TOV20","TOV15","TOV10" refer, respectively, to the simulations with s
 
 ## Course notes
 I added my handwritten notes, divided in two sections. One covers the theory of numerical methods for PDE solvers, the other covers the theory of Numerical Relativity, with the 3+1 decomposition of spacetime, ADM and BSSN formulations, and related topics linked to the Einstein Toolkit
+
+## References used for studying
+- Baumgarte, T.W. and Shapiro, S.L. (2010) _Numerical Relativity: Solving Einstein’s Equations on the Computer._ Cambridge: Cambridge University Press.
+- E. Gourgoulhon. _3+1 Formalism and Bases of Numerical Relativity_. 2007. arXiv: gr-qc/0703035 [gr-qc]. url: https://arxiv.org/abs/gr-qc/0703035
+- Randall J. LeVeque, _Numerical Methods for Conservation Laws_ (1992), Birkhäuser Basel
