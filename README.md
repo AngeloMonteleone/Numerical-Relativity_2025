@@ -1,5 +1,5 @@
 # Numerical-Relativity_2025
-Repository for the 2024-25 course in Numerical Relativity. The repository is organized as follows
+Repository for the [2024-25 course in Numerical Relativity](https://elearning.unimib.it/course/view.php?id=58164). The repository is organized as follows
 ## Homework 1
 There is one repository for each exercise of the Assignement (Homework 1.1, Homework 1.2, Homework 1.3). The report is the file _Numerical_Relativity_1.pdf_
 ### Homework 1.1 and 1.2: Advection equation
