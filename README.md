@@ -17,7 +17,7 @@ Goal: simulation of the Burgers' equation using the Upwind scheme. Study of shoc
   - "makeani.py" Script used to animate the evolution of the function. It can be used either to plot a live animation while the integration is going or to produce a GIF with the evolution of the function over time. 
 - There are also different directories containing the images used for the assignments and some example animations.
 ## Homework 2
-There are two repositories, one for the first excercise (the SOD shock tube) and one for the second (the simulation of a stable TOV solution)
+There are two repositories, one for the first excercise (the SOD shock tube) and one for the second (the simulation of a stable TOV solution). The report is the file _Numerical_Relativity_2.pdf_
 ### SOD
 The repository contains the parameter files used for the simulations ("Sod_1d_200.par","Sod_1d_400.par","Sod_1d_800.par") and some plots. The images containing the word "subplot" consist of three plots, one for the initial state, one for an intermediate state at half the simulated time and one at the final instant of the simulation (compared also with the exact solution)
 - "SOD_subplots" for the evolution of the density
