@@ -1,14 +1,16 @@
 # Numerical-Relativity_2025
 Repository for the 2024-25 course in Numerical Relativity. The repository is organized as follows
 ## Homework 1
-There is one repository for each exercise of the Assignement (Homework 1.1, Homework 1.2, Homework 1.3).
-### Homework 1.1 and 1.2
+There is one repository for each exercise of the Assignement (Homework 1.1, Homework 1.2, Homework 1.3). The report is the file _Numerical_Relativity_1.pdf_
+### Homework 1.1 and 1.2: Advection equation
+Goal: simulation of the advection equation with the schemes FTCS, Lax-Friedrichs, Lax-Wendroff and Leapfrog. Stability analysis and CFL condition. 
 - Scripts
   - "study_advection.py" This is used to plot the evolution of the function at some given instants and the evolution of the norm.
   - "repeated_advection.py" This is used to compare the results for different courant factors. The output is a single plot with the evolution of the norm for the different $$C_f$$ values.
   - "makeani.py" Script used to animate the evolution of the function. It can be used either to plot a live animation while the integration is going or to produce a GIF with the evolution of the function over time. 
 - There are also different directories containing the images used for the assignments and some example animations.
-### Homework 1.3
+### Homework 1.3: Burgers' equation
+Goal: simulation of the Burgers' equation using the Upwind scheme. Study of shock formation and comparison between conservative and non-conservative schemes.
 - Scripts
   - "study_burgers.py" This is used to plot the evolution of the function at some given instants.
   - "repeated_burgers.py" This is used to compare the results for different number of points $$J$$. The output is a single plot with the evolution of the norm for the different $$J$$ values.- 
